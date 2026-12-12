@@ -7,6 +7,7 @@ st.write("""
 # Heart Disease Predictor Using Python and Machine Learning
 This app uses a machine learning model to predict the likelihood of a patient having heart disease.
 """)
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 model_options=["Random Forest","SVM","XG Boost","Logistic","Decision","KNeighbors"]
 model_selection=st.sidebar.pills("Machine Learning Algorithm to Use :",model_options)
